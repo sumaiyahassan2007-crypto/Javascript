@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 22</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+<body
+    class="min-h-screen flex items-center  bg-gradient-to-br from-indigo-200 via-purple-200 to-pink-200"
+    >
+    <!-- =======1st screen======= -->
+    <div 
+    id="firstscreen"
+    class="w-full max-w-sm bg-white/80 backdrop-blur-md shadow-2xl rounded-2xl p-8 m-auto items-center"
+    >
+        <div class="">
+            <input 
+            id="firstScreenName"
+            type="number" 
+            placeholder="Enter Your number" 
+            class="w-full border border-gray-300 rounded-md px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400 ">
+            
+            <input 
+            id="firstScreenPassword"
+            type="password" 
+            class=" w-full border  border-gray-300  rounded-md mt-5 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400" 
+            placeholder="Enter Your PIN"
+            >
+        </div>
+        <p id="firstScreenErrornum"
+        class="text-red-500 text-sm font-semibold mt-3" hidden>Please enter your number.</p>
+        <p id="firstScreenErrorPIN"
+        class="text-red-500 text-sm font-semibold mt-3" hidden>Please enter your PIN.</p>
+
+
+        <button 
+        id="firstScreenBtn"
+        class="w-full  bg-gradient-to-br from-indigo-300 via-purple-400 to-pink-500 rounded-2xl mt-5 px-5 py-5 font-bold text-xl text-white">
+        Login
+        </button>
+    </div>
+    <!-- =======1st screen======= -->
+
+<!-- =======2nd screen======= -->
+    <div 
+    id="scdsreen"
+    class="w-full max-w-sm bg-white/80 backdrop-blur-md shadow-2xl rounded-2xl p-8 m-auto items-center" hidden >
+        <div class="">
+            <button 
+            id="totalAmmountBtn"
+            class="w-full  bg-gradient-to-br from-indigo-300 via-purple-400 to-pink-500 rounded-2xl mt-2 px-5 py-5 font-bold text-xl text-white">
+                Available amount <P id="totalAmmount">100000</P>
+            </button>
+
+            <P 
+            class="text-pink-500 text-2xl font-bold mt-5"
+            >
+            Add money</P>
+            <input id="addMoneyInput" type="text" placeholder="Add money" class="w-full border border-gray-300 rounded-md px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400 ">
+
+
+            <button 
+            onclick="addMoneyBtn()"
+            id="addMoneyBtn"
+            class="w-full  bg-gradient-to-br from-indigo-300 via-purple-400 to-pink-500 rounded-2xl mt-2 px-5 py-5 font-bold text-xl text-white">
+                Add money
+            </button>
+            <P 
+            class="text-pink-500 text-2xl font-bold mt-5"
+            >
+            Cash out</P>
+            <input 
+            id="cashOutInput"
+            type="text" 
+            class=" w-full border  border-gray-300  rounded-md mt-2 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400" placeholder="Cash out">
+        </div>
+        
+
+        <button 
+        onclick="cashOutBtn()"
+        id="cashOutBtn"
+        class="w-full  bg-gradient-to-br from-indigo-300 via-purple-400 to-pink-500 rounded-2xl mt-2 px-5 py-5 font-bold 
+        text-xl text-white">
+         Cash out
+        </button>
+<!-- =======2nd screen======= -->
+
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+
+    
+</html>
